@@ -1,9 +1,9 @@
 # R Abhiram
 
-**AI / ML Systems Engineer** · Bengaluru, India  
+**AI / ML Engineer** · Bengaluru, India  
 B.E. Computer Science & Engineering (VTU, 2026) · Ex-AI/ML Developer Intern @ Festiva Moments
 
-I work across the ML systems stack — from **custom Triton/CUDA GPU kernels**, **LLM quantization & pretraining research**, and **evaluation pipelines** to **grounded AI agents** and **production serverless web platforms**.
+I work across the ML and AI engineering stack — from **LLM pretraining, quantization, and evaluation pipelines** to **grounded tool-calling agents** and **production serverless web platforms**.
 
 [LinkedIn](https://www.linkedin.com/in/abhiram-r-a23b5431a) · [IEEE Xplore Publication](https://ieeexplore.ieee.org/document/11451133/) · [Email](mailto:abhiram.r.anusha@gmail.com)
 
@@ -20,10 +20,10 @@ I work across the ML systems stack — from **custom Triton/CUDA GPU kernels**, 
 
 ---
 
-### Research, Systems & Production Highlights
+### Research, Model Development & Production Highlights
 
 * **Published Research (IEEE ICECIT 2025):** *"Compression and Fine-Tuning of Large Language Models"* ([IEEE Xplore](https://ieeexplore.ieee.org/document/11451133/)) — benchmarked **Qwen2.5-14B-Instruct** across BitsAndBytes NF4, HQQ (3/4-bit), AWQ, pruning, and QLoRA on 4 GPUs (T4 to RTX 4090), achieving **75% size reduction** and **57–76 tok/s** with <=2% accuracy drop across GSM8K, HumanEval, MBPP, and StereoSet.
-* **LLM Pretraining & GPU Systems:** Built custom forward/backward **Triton CUDA kernels** (including a two-pass tiled cross-entropy kernel achieving **1.57x speedup** and **2.86x lower VRAM** vs. PyTorch CE), zero-copy Parquet training streamers, exact speculative decoding (**2.05x speedup**), and low-level SIMD/megakernel benchmarks. *(Research artifacts & model links available on request / via resume.)*
+* **LLM Pretraining & Evaluation:** Designed and ran iso-FLOP pretraining ablations, multi-session BF16 training pipelines with memory-efficient cross-entropy (**2.86x lower VRAM**) and resumable Parquet streaming, exact speculative decoding benchmarks (**2.05x speedup**), and `lm-eval` diagnostics (`<bos>` attention-sink fix). *(Model cards & benchmarks available on request / via resume.)*
 * **Production Web Platform — [ICS](https://ics.weekly-satisfaction-api.workers.dev):** Multi-company serverless customer satisfaction platform deployed on **Cloudflare Workers, D1 (SQLite), and Durable Objects** with scrypt auth, Turnstile bot protection, DPDP privacy controls, RBAC, **67 automated tests**, and load testing on 52K reviews / 260K records.
 * **Industry Experience — Festiva Moments (AI-ML Developer Intern, Bengaluru):** Built **QuoteMaster AI** (vendor pricing estimator + TF-IDF/FAISS quote retrieval + Streamlit dashboard) and fine-tuned DistilBERT for text classification.
 
@@ -31,10 +31,10 @@ I work across the ML systems stack — from **custom Triton/CUDA GPU kernels**, 
 
 ### Core Stack
 
-* **LLM & GPU Systems:** PyTorch · Triton (CUDA) · FlexAttention · `torch.compile` · CUDA Graphs · QLoRA · Quantization (NF4 / HQQ / AWQ) · `lm-eval`
+* **LLM Training & Optimization:** PyTorch · Hugging Face Transformers · FlexAttention · `torch.compile` · QLoRA · Quantization (NF4 / HQQ / AWQ) · `lm-eval`
 * **Applied AI & ML:** Tool-Calling Agents · RAG · FAISS · Scikit-learn · XGBoost · LightGBM · Pandas · NumPy
 * **Backend & Cloud:** Python · JavaScript · SQL (SQLite / FTS5) · C/C++ · Cloudflare Workers · D1 · Durable Objects · Node.js · FastAPI · Streamlit · Pytest · Linux
 
 ---
 
-*Open to **AI/ML Engineer, ML Systems, Research Engineer, or Applied AI** roles & internships (Bengaluru or Remote). Reach out at [abhiram.r.anusha@gmail.com](mailto:abhiram.r.anusha@gmail.com).*
+*Open to **AI/ML Engineer, Research Engineer, or Applied AI** roles & internships (Bengaluru or Remote). Reach out at [abhiram.r.anusha@gmail.com](mailto:abhiram.r.anusha@gmail.com).*
